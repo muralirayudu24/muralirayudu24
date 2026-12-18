@@ -1,106 +1,96 @@
 <div align="center">
 
-# MURALI RAYUDU
+# Murali Rayudu
 
-### SENIOR SOFTWARE ENGINEER · AI/ML · GENERATIVE AI
+**Senior Software Engineer · AI/ML · Generative AI · Backend Systems**
 
-**20+ years building software, backend platforms, and intelligent applications.**
+Designing reliable software platforms and practical AI-powered solutions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-muralirayudu24-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/muralirayudu24)
-[![Profile views](https://komarev.com/ghpvc/?username=muralirayudu24&style=flat-square&color=0f766e)](https://github.com/muralirayudu24)
+[![GitHub](https://img.shields.io/badge/GitHub-muralirayudu24-24292f?style=flat-square&logo=github)](https://github.com/muralirayudu24)
+[![Profile views](https://komarev.com/ghpvc/?username=muralirayudu24&style=flat-square&color=475569)](https://github.com/muralirayudu24)
 
 </div>
 
 ---
 
-## PROFILE
+## Professional Profile
 
-Senior Software Engineer focused on building dependable enterprise software and scalable backend systems. Experienced in **Python, AI/ML, Generative AI, RAG, AI agents, and cloud services**—from architecture and implementation through deployment and production support.
+Senior Software Engineer with **20+ years of experience** designing, developing, and delivering enterprise applications, backend platforms, APIs, and cloud services.
 
-I combine hands-on engineering with technical leadership, mentoring teams and delivering measurable improvements in accuracy, performance, automation, and delivery speed.
+My current technical focus is **Generative AI, AI agents, retrieval-augmented generation (RAG), and LLM evaluation**, supported by a strong background in Python, backend architecture, machine learning, performance engineering, and cloud infrastructure.
 
-## IMPACT AT A GLANCE
+I bring hands-on engineering experience together with technical leadership, having guided engineering teams and delivered systems with measurable improvements in scale, accuracy, operational efficiency, and deployment speed.
 
-<table>
-<tr>
-<td align="center" width="25%">
+## Selected Results
 
-### 100K+
+| Engineering area | Measurable result |
+|---|---:|
+| API engineering | Services supporting **100,000+ daily requests** |
+| Retrieval-augmented generation | RAG system supporting **20,000+ documents** |
+| Machine learning | Classification accuracy improved from **82% to 96%** |
+| Workflow automation | Manual processing time reduced by **62%** |
+| Performance optimization | Memory consumption reduced by **32%** in Rust components |
+| Delivery automation | Deployment time reduced from **50 to 20 minutes** |
+| Technical leadership | Led and mentored teams of up to **12 engineers** |
 
-Daily API requests supported
+## Core Competencies
 
-</td>
-<td align="center" width="25%">
+- **Generative AI:** LLM applications, AI agents, RAG pipelines, embeddings, vector indexing, semantic search, and LLM evaluation.
+- **Machine Learning:** TensorFlow, PyTorch, deep learning, natural language processing, classification, and predictive analytics.
+- **Backend Engineering:** Python, Django, FastAPI, Flask, Node.js, RESTful APIs, GraphQL, SOAP, and asynchronous processing.
+- **Software Architecture:** System design, scalable services, database architecture, caching, performance tuning, and monitoring.
+- **Cloud & DevOps:** AWS, Docker, GitHub Actions, Jenkins, CI/CD, Linux, and production infrastructure.
+- **Engineering Leadership:** Technical planning, mentoring, code reviews, testing, and production delivery.
 
-### 20K+
+## Technical Skills
 
-Documents supported by a RAG system
-
-</td>
-<td align="center" width="25%">
-
-### 82% → 96%
-
-ML classification accuracy
-
-</td>
-<td align="center" width="25%">
-
-### 62%
-
-Less manual processing time
-
-</td>
-</tr>
-</table>
-
-Additional engineering results:
-- Reduced memory consumption by **32%** through Rust optimization.
-- Cut deployment time from **50 minutes to 20 minutes** using CI/CD automation.
-- Led and mentored engineering teams of up to **12 people**.
-
-## AREAS OF EXPERTISE
-
-| Area | Focus |
-|---|---|
-| **Generative AI** | LLM applications, AI agents, OpenAI API, RAG, embeddings, semantic search, LLM evaluation |
-| **Machine Learning** | TensorFlow, PyTorch, deep learning, NLP, classification, predictive analytics |
-| **Backend Engineering** | Python, Django, FastAPI, Flask, Node.js, REST, GraphQL, SOAP, asynchronous processing |
-| **Architecture & Performance** | System design, scalable services, database optimization, caching, performance tuning |
-| **Cloud & DevOps** | AWS, Docker, GitHub Actions, Jenkins, CI/CD, Linux, Nginx |
-| **Engineering Leadership** | Technical planning, mentoring, code reviews, testing, production delivery |
-
-## TECHNOLOGIES
-
-<div align="center">
-
-**LANGUAGES**
+<details open>
+<summary><strong>Programming Languages</strong></summary>
+<br>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/CSharp-239120?style=flat-square&logo=csharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-**AI / ML**
+</details>
+
+<details open>
+<summary><strong>AI, Machine Learning & Generative AI</strong></summary>
+<br>
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 
-**BACKEND / WEB**
+`LLMs` · `AI Agents` · `RAG` · `Embeddings` · `Vector Indexing` · `Semantic Search` · `NLP` · `LLM Evaluation` · `Classification` · `Predictive Analytics`
+
+</details>
+
+<details open>
+<summary><strong>Backend, APIs & Web</strong></summary>
+<br>
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**DATA / CLOUD / TOOLS**
+`NestJS` · `.NET` · `ASP.NET` · `REST` · `GraphQL` · `SOAP` · `Three.js`
+
+</details>
+
+<details>
+<summary><strong>Databases, Cloud & DevOps</strong></summary>
+<br>
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -109,57 +99,21 @@ Additional engineering results:
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
-</div>
+Also experienced with Microsoft SQL Server, Firebase, AWS EC2, S3, RDS, Lambda, CloudWatch, Gunicorn, and Uvicorn.
 
-Other technologies include C, .NET, ASP.NET, Express.js, NestJS, Three.js, Unity, Unreal Engine, Microsoft SQL Server, Firebase, Nginx, Gunicorn, and Uvicorn.
+</details>
 
-## PROFESSIONAL EXPERIENCE
+<details>
+<summary><strong>Interactive & 3D Development</strong></summary>
+<br>
 
-**Senior Software Engineer**  
-Arete IT Services Private Limited · April 2023 – Present
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?style=flat-square&logo=unrealengine&logoColor=white)
 
-- Lead and mentor a team of 12 engineers across AI and backend projects.
-- Build Python/FastAPI services supporting more than 100,000 daily API requests.
-- Develop ML solutions, Generative AI applications, AI agents, and LLM evaluation workflows.
-- Built a RAG solution supporting more than 20,000 documents.
-- Deploy containerized services to AWS and automate delivery with GitHub Actions and Jenkins.
-
-**Senior Software Engineer**  
-JKS Soft Tech Private Limited · October 2014 – January 2023
-
-- Led a team of eight developers.
-- Built backend applications and APIs with Python, Django, Flask, and FastAPI.
-- Developed predictive analytics and classification applications.
-- Designed data systems handling more than five million records.
-- Improved API response time by 40% and reduced infrastructure costs by 23%.
-- Established code review, testing, and CI/CD practices.
-
-**Software Engineer**  
-Edserv Softsystems · January 2010 – June 2014
-
-- Developed enterprise applications and reusable components with C++, C#, .NET, and ASP.NET.
-- Built interactive 3D applications with Unity and Unreal Engine.
-- Integrated backend systems through REST APIs and SOAP services.
-
-**Junior Software Developer**  
-Edserv Softsystems · January 2006 – December 2009
-
-- Developed and maintained desktop and web applications using C, C++, Java, PHP, and MySQL.
-- Worked on application features, database operations, debugging, testing, and releases.
-
-## EDUCATION
-
-**Bachelor of Technology (B.Tech.) — Computer Science and Engineering**  
-Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT) · 2001–2005
-
----
-
-<div align="center">
-
-*Engineering practical solutions. Building intelligent systems. Improving every day.*
-
-</div>
+</details>
